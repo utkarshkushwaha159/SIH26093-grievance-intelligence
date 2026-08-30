@@ -1,36 +1,106 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Adaptive AI Grievance Intelligence Platform (SIH26093)
 
-## Getting Started
+> **Respond Now. Understand Deeply. Act Proactively.**
 
-First, run the development server:
+An AI-assisted grievance intelligence platform built for **Smart India Hackathon 2026 (Problem Statement SIH26093)**. Designed for citizens, authorized grievance officers, and administrative leaders.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌟 Key Differentiators & Core Features
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Silent Distress Mode ⭐**
+   - Visually distinct, minimal, discreet interface designed for unsafe or high-risk reporting environments.
+   - 100% tap-based interaction (`[ I AM SAFE ]`, `[ I FEEL UNSAFE ]`, `[ I NEED HELP ]`, category selector, urgency selector).
+   - Prominent **Quick Exit** button that immediately redirects to `google.com` to prevent observation.
+   - Built-in transparent privacy disclaimers and confidential handling flags.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Immediate Assistance & Wellbeing Support ⭐**
+   - Dynamic urgency & distress detection during voice and text interactions.
+   - Immediate safety triage (*"Are you currently in immediate danger?"*) with direct helplines (`112`, `181`, `1930`).
+   - Calming, non-patronizing interactive breathing and grounding exercises (*"Breathe in"*, *"Hold"*, *"Breathe out"*).
 
-## Learn More
+3. **Case Relationship Graph ⭐**
+   - Interactive SVG visual network mapping current grievance cases to related historical records.
+   - Highlights semantic match percentages (e.g. `91%`, `87%`, `81%`) and shared factors (jurisdiction overlap, repeated incident timeline, common entity involved).
 
-To learn more about Next.js, take a look at the following resources:
+4. **Explainable Priority & Potential Delay-Risk Intelligence ⭐**
+   - Prototype prioritization model decomposing case score (e.g. `87/100`) into transparent factor contributions (High vulnerability indicators `+25`, Threat content `+20`, Related historical cases `+18`, Location pattern `+14`, Workload risk `+10`).
+   - Quantified delay risk assessment (`76%`) with actionable administrative interventions (supervisor review, witness statement request, workload rebalancing).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🧭 Platform Experience Map (28 Routes)
 
-## Deploy on Vercel
+### 🧑 Citizen Experience
+- **Home Dashboard**: `/citizen`
+- **Report Hub**: `/citizen/report` (Choose Speak, Write, or Report Discreetly)
+- **Voice Reporting**: `/citizen/report/voice` (Live Hindi transcript, animated waveform, real-time SVI 82/100)
+- **Text Reporting**: `/citizen/report/text` (Conversational intake)
+- **Silent Distress Mode**: `/citizen/report/silent` (Tap-based discreet intake & Quick Exit)
+- **Immediate Assistance**: `/citizen/assistance` (Safety check & breathing guide)
+- **AI Case Preview**: `/citizen/report/preview` (Extracted key facts & authority recommendation)
+- **Case Submitted**: `/citizen/report/submitted` (Confirmation with Case ID `NHAA-00421`)
+- **My Cases**: `/citizen/cases`
+- **Case Tracking Timeline**: `/citizen/cases/:id`
+- **Citizen Profile**: `/citizen/profile`
+- **Support & FAQs**: `/citizen/support`
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 👮 Officer Portal
+- **Officer Login**: `/officer/login`
+- **Dashboard**: `/officer` (Caseload metrics & Priority Queue table)
+- **Priority Queue**: `/officer/queue`
+- **All Cases Directory**: `/officer/cases` (Search, category, priority, region filters)
+- **Case Intelligence**: `/officer/cases/:id` (3-column layout: Case Info, AI Brief, Intelligence Panel)
+- **Relationship Graph**: `/officer/cases/:id/graph` (Visual SVG node network)
+- **Related Cases Deep-Dive**: `/officer/cases/:id/related`
+- **Case Action Panel**: `/officer/cases/:id/actions` (Administrative interventions with audit memos)
+- **Intelligence Hub**: `/officer/intelligence` (Cluster analysis & high-SVI queues)
+- **Officer Analytics**: `/officer/analytics` (SLA performance, workload trends)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 🛡️ Admin Experience
+- **Admin Login**: `/admin/login`
+- **System Overview**: `/admin` (System KPIs, 6-month trends, emerging patterns)
+- **Trends**: `/admin/trends` (Volume & category charts)
+- **Regional Intelligence**: `/admin/regions` (Regional drilldown & category breakdowns)
+- **Delay / Risk Analytics**: `/admin/risk` (Department response benchmarks & bottlenecks)
+- **National Oversight Registry**: `/admin/cases` (Compliance registry with CSV export)
+- **Audit & Security**: `/admin/audit` (Role-Based Access Control & audit logs)
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js 16 (App Router with Turbopack)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS v4 (Light-first aesthetic, warm neutrals, calm teal primary)
+- **Icons**: Lucide React
+- **Charts**: Recharts
+- **Typography**: Plus Jakarta Sans, Inter, Noto Sans Devanagari
+
+---
+
+## 🚀 Getting Started
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/utkarshkushwaha159/SIH26093-grievance-intelligence.git
+   cd SIH26093-grievance-intelligence
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+---
+
+## 🏆 Smart India Hackathon 2026
+- **Problem Statement**: SIH26093 — AI-Powered NHAA Case Intelligence & Real-Time Vulnerability Assessment
+- **Philosophy**: *Respond Now. Understand Deeply. Act Proactively.*
